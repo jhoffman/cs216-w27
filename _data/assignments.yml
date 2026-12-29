@@ -1,0 +1,116 @@
+# Every deadline in the course, one entry each. These appear as "Due" labels
+# on the Schedule, listed under the last class meeting on or before the due
+# date. The Schedule is the only page that shows due dates.
+#
+#   title:      what is due
+#   type:       review | seminar | project (for your own bookkeeping)
+#   due:        YYYY-MM-DD
+#   time:       optional; only for deadlines that are not 11:59pm, e.g. "12pm"
+#   link:       handout or Canvas item; the title links to it once set
+
+- title: "Seminar role sign-up"
+  type: seminar
+  due: 2027-01-08
+  link: ""
+
+- title: "Review: ViT (first attempt)"
+  type: review
+  due: 2027-01-11
+  time: "12pm"
+  link: ""
+
+- title: "Review: Swin"
+  type: review
+  due: 2027-01-13
+  time: "12pm"
+  link: ""
+
+- title: "Review: DINO"
+  type: review
+  due: 2027-01-20
+  time: "12pm"
+  link: ""
+
+- title: "Review: CLIP (critique an AI review)"
+  type: review
+  due: 2027-01-25
+  time: "12pm"
+  link: ""
+
+- title: "Review: Faster R-CNN"
+  type: review
+  due: 2027-01-27
+  time: "12pm"
+  link: ""
+
+- title: "Project groups"
+  type: project
+  due: 2027-01-29
+  link: ""
+
+- title: "Review: YOLO (strengths and weaknesses)"
+  type: review
+  due: 2027-02-01
+  time: "12pm"
+  link: ""
+
+- title: "Review: DETR"
+  type: review
+  due: 2027-02-03
+  time: "12pm"
+  link: ""
+
+- title: "Review: Mask R-CNN"
+  type: review
+  due: 2027-02-08
+  time: "12pm"
+  link: ""
+
+- title: "Proposal deck"
+  type: project
+  due: 2027-02-09
+  link: ""
+
+- title: "Proposal peer reviews"
+  type: project
+  due: 2027-02-16
+  link: ""
+
+- title: "Review: SAM 2"
+  type: review
+  due: 2027-02-17
+  time: "12pm"
+  link: ""
+
+- title: "Baseline milestone"
+  type: project
+  due: 2027-02-19
+  link: ""
+
+- title: "Review: LLaVA"
+  type: review
+  due: 2027-02-22
+  time: "12pm"
+  link: ""
+
+- title: "Review: VRB"
+  type: review
+  due: 2027-02-24
+  time: "12pm"
+  link: ""
+
+- title: "Review: Latent Diffusion"
+  type: review
+  due: 2027-03-01
+  time: "12pm"
+  link: ""
+
+- title: "Final session materials"
+  type: project
+  due: 2027-03-18
+  link: ""
+
+- title: "Final project page + code"
+  type: project
+  due: 2027-03-19
+  link: ""
