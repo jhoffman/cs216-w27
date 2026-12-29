@@ -1,0 +1,44 @@
+---
+layout: default
+title: "Home"
+---
+
+<section class="card" aria-labelledby="overview">
+  <h2 id="overview">Overview</h2>
+  <p>CS 216 is a graduate seminar on computer vision. We read 13 papers, in five sections: supervised architectures, foundation features, detection, segmentation, and applications. Everyone reads every paper and reviews every paper from ViT on. The instructor presents the first three papers, and students present the other ten.</p>
+  <p>The course also teaches you to review papers, present them, design experiments, and make figures. In the <a href="{{ '/project/' | relative_url }}">project</a>, you work in a pair or trio to answer one question with a measured number.</p>
+  <p>Your grade comes from <a href="{{ '/seminars/' | relative_url }}">paper reviews, one presentation, and participation</a>, plus the project. There are no programming assignments and no exam. You don't need a prior machine learning course.</p>
+
+  <dl class="facts">
+    <dt>Class</dt>
+    <dd>{{ site.lecture_days }}, {{ site.lecture_time }}</dd>
+    <dt>Location</dt>
+    <dd>{{ site.lecture_location }}</dd>
+    <dt>Dates</dt>
+    <dd>Class meetings, holidays, the final session, and all deadlines are on the <a href="{{ '/schedule/' | relative_url }}">Schedule</a>.</dd>
+  </dl>
+</section>
+
+<section class="card" aria-labelledby="links">
+  <h2 id="links">Important links</h2>
+  <ul>
+    <li>{% if site.ed_discussion != "" %}<a href="{{ site.ed_discussion }}">Ed Discussion</a>{% else %}<strong>Ed Discussion</strong> <span class="muted">(link coming soon)</span>{% endif %}: questions and announcements.</li>
+    <li>{% if site.canvas != "" %}<a href="{{ site.canvas }}">Canvas</a>{% else %}<strong>Canvas</strong> <span class="muted">(link coming soon)</span>{% endif %}: all submissions, grades, slides, readings, and the review template.</li>
+  </ul>
+</section>
+
+<section class="card" aria-labelledby="staff">
+  <h2 id="staff">Instructor</h2>
+  <p>Post course questions on Ed Discussion, where your classmates can see the answer too. For private matters, such as grades or personal circumstances, email from your UCI address{% if site.staff_email and site.staff_email != "" %} to <a href="mailto:{{ site.staff_email }}">{{ site.staff_email }}</a>{% endif %}. There is no teaching assistant this quarter.</p>
+  <ul class="staff-list">
+    {% for person in site.data.staff %}
+    <li class="staff-card">
+      <img src="{{ person.img | relative_url }}" alt="" width="120" height="120">
+      <h3>{% if person.url and person.url != "" %}<a href="{{ person.url }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</h3>
+      <p class="staff-role">{{ person.role }}</p>
+      {% if person.office_hours %}<p><strong>Office hours:</strong> {{ person.office_hours }}</p>{% endif %}
+      {% if person.location %}<p><strong>Location:</strong> {{ person.location }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
