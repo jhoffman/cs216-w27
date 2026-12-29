@@ -1,0 +1,85 @@
+---
+layout: default
+title: "Schedule"
+---
+{% comment %}
+  The only page with dates. Rows come from _data/schedule.tsv; each
+  "subheading" row starts a new week (<tbody role="rowgroup">). "Due" labels come from
+  _data/assignments.yml: an item is listed on the last class meeting on or
+  before its due date, so deadlines on non-class days show up in the right week.
+{% endcomment %}
+{% assign dated = site.data.schedule | where_exp: "r", "r.date != nil" %}
+
+<p class="note">This schedule is tentative and may change. Changes will be announced on Ed Discussion.</p>
+
+<p><strong>Reviews are due at 12pm on the day of the session</strong>, two hours before class. Every other deadline is 11:59pm Pacific unless a time is shown. Seminar slides are due at 5pm the day before your session. Submit everything on <a href="{{ site.canvas }}">Canvas</a>, and see the <a href="{{ '/syllabus/' | relative_url }}#late-policy">late policy</a>: late work is not accepted.</p>
+
+<p>Readings: <strong>FCV</strong> is <cite>Foundations of Computer Vision</cite>, by Torralba, Isola, and Freeman, free online; see <a href="{{ '/resources/' | relative_url }}">Resources</a> for this and other background readings.</p>
+
+<p>An <strong>opener</strong> is the first session of a section and starts with a framing lecture. A <strong>lesson + paper</strong> session ends with a mini lesson on a research skill. See <a href="{{ '/seminars/' | relative_url }}">Seminars</a> for how sessions run.</p>
+
+<div class="table-scroll" role="region" aria-labelledby="schedule-caption" tabindex="0">
+  <table class="data-table stack" role="table">
+    <caption id="schedule-caption">{{ site.course_code }} {{ site.term }} schedule, by week. Class meets {{ site.lecture_days }}.</caption>
+    <colgroup>
+      <col class="col-date">
+      <col>
+      <col>
+      <col class="col-due">
+    </colgroup>
+    <thead role="rowgroup">
+      <tr role="row">
+        <th role="columnheader" scope="col">Date</th>
+        <th role="columnheader" scope="col">Topic</th>
+        <th role="columnheader" scope="col">Paper or reading</th>
+        <th role="columnheader" scope="col">Due</th>
+      </tr>
+    </thead>
+    {% assign di = 0 %}
+    {% for row in site.data.schedule %}
+      {% if row.type == "subheading" %}
+        {% unless forloop.first %}</tbody>{% endunless %}
+        <tbody role="rowgroup">
+          <tr class="week-row" role="row">
+            <th role="rowheader" scope="colgroup" colspan="4">{{ row.topic }}</th>
+          </tr>
+      {% else %}
+        {% assign next = di | plus: 1 %}
+        {% if dated[next] %}{% assign next_date = dated[next].date %}{% include iso-date.html date=next_date %}{% assign until = iso_date %}{% else %}{% assign until = "9999-12-31" %}{% endif %}
+        {% include iso-date.html date=row.date %}{% assign row_date = iso_date %}
+          <tr{% if row.type %} class="{{ row.type }}"{% endif %} role="row">
+            <th role="rowheader" scope="row">{{ row_date | date: "%a, %b %-d" }}</th>
+            <td role="cell">
+              {% case row.type %}
+                {% when "cancelled" %}<span class="tag tag-cancel">No class</span>
+                {% when "opener" %}<span class="tag tag-opener">Opener</span>
+                {% when "lesson" %}<span class="tag tag-lesson">Lesson + paper</span>
+                {% when "project" %}<span class="tag tag-project">Project</span>
+                {% when "final" %}<span class="tag tag-final">Final session</span>
+              {% endcase %}
+              {{ row.topic }}
+              {% if row.lesson %}<span class="lesson-line"><strong>Lesson:</strong> {{ row.lesson }}</span>{% endif %}
+              {% if row.notes %}<span class="lesson-line muted">{{ row.notes }}</span>{% endif %}
+            </td>
+            <td role="cell">{%- if row.link %}<a href="{{ row.link }}">{{ row.paper }}{% if row.link contains ".pdf" %} (PDF){% endif %}</a>{% else %}{{ row.paper }}{% endif -%}
+              {%- if row.citation %}<span class="lesson-line muted">{{ row.citation }}</span>{% endif -%}</td>
+            <td role="cell">{%- capture items %}
+                {% for a in site.data.assignments %}
+                  {% assign d = a.due | date: "%Y-%m-%d" %}
+                  {% if d >= row_date and d < until %}
+                    <li>
+                      <span class="tag tag-due">Due{% if d != row_date %} {{ a.due | date: "%a %-m/%-d" }}{% endif %}</span>
+                      {% if a.link and a.link != "" %}<a href="{{ a.link | relative_url }}">{{ a.title }}</a>{% else %}{{ a.title }}{% endif %}{% if a.time %} <strong>({{ a.time }})</strong>{% endif %}
+                    </li>
+                  {% endif %}
+                {% endfor %}
+              {% endcapture -%}
+              {%- assign items = items | strip -%}
+              {%- if items != "" %}<ul class="due-list">{{ items }}</ul>{% endif -%}</td>
+          </tr>
+        {% assign di = di | plus: 1 %}
+      {% endif %}
+      {% if forloop.last %}</tbody>{% endif %}
+    {% endfor %}
+  </table>
+</div>

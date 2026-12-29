@@ -1,0 +1,33 @@
+week	date	topic	lesson	paper	link	citation	type	notes
+1		Week 1					subheading	
+1	2027-01-04	Introduction: what it means to understand an image, how sessions run, and what a good presentation looks like		FCV 1–3				Project instructions posted
+1	2027-01-06	Supervised architectures: supervised learning and CNNs		ResNet: Deep Residual Learning for Image Recognition	https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf	He et al., CVPR 2016	opener	
+2		Week 2					subheading	
+2	2027-01-11	Supervised architectures: transformers	Reading papers in the age of LLMs	ViT: An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale	https://arxiv.org/abs/2010.11929	Dosovitskiy et al., ICLR 2021	lesson	
+2	2027-01-13	Supervised architectures: hierarchy and efficiency	How to write a review	Swin Transformer: Hierarchical Vision Transformer using Shifted Windows	https://arxiv.org/abs/2103.14030	Liu et al., ICCV 2021	lesson	
+3		Week 3					subheading	
+3	2027-01-18	MLK Day					cancelled	
+3	2027-01-20	Foundation features: self-supervised and language-supervised learning		DINO: Emerging Properties in Self-Supervised Vision Transformers	https://arxiv.org/pdf/2104.14294.pdf	Caron et al., ICCV 2021	opener	
+4		Week 4					subheading	
+4	2027-01-25	Foundation features: vision and language	Reviewing with an LLM and critiquing its review	CLIP: Learning Transferable Visual Models From Natural Language Supervision	https://arxiv.org/abs/2103.00020	Radford et al., ICML 2021	lesson	
+4	2027-01-27	Detection: the task, its metrics, and two-stage detectors		Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks	https://arxiv.org/abs/1506.01497	Ren et al., NeurIPS 2015	opener	
+5		Week 5					subheading	
+5	2027-02-01	Detection: one-stage detectors	Peer feedback on strengths and weaknesses	YOLO: You Only Look Once: Unified, Real-Time Object Detection	https://arxiv.org/abs/1506.02640	Redmon et al., CVPR 2016	lesson	
+5	2027-02-03	Detection: set prediction with transformers	Making presentations	DETR: End-to-End Object Detection with Transformers	https://arxiv.org/abs/2005.12872	Carion et al., ECCV 2020	lesson	
+6		Week 6					subheading	
+6	2027-02-08	Segmentation: semantic, instance, and promptable		Mask R-CNN	https://arxiv.org/abs/1703.06870	He, Gkioxari, Dollár & Girshick, ICCV 2017	opener	
+6	2027-02-10	Proposal presentations and discussion	Keeping up with arXiv				project	
+7		Week 7					subheading	
+7	2027-02-15	Presidents’ Day					cancelled	
+7	2027-02-17	Segmentation: promptable, in images and video	Designing experiments	SAM 2: Segment Anything in Images and Videos	https://arxiv.org/abs/2408.00714	Ravi et al., ICLR 2025	lesson	
+8		Week 8					subheading	
+8	2027-02-22	Applications: from features to systems, and vision-language models		LLaVA: Visual Instruction Tuning	https://arxiv.org/abs/2304.08485	Liu et al., NeurIPS 2023	opener	
+8	2027-02-24	Applications: robot learning	Making figures	VRB: Affordances from Human Videos as a Versatile Representation for Robotics	https://robo-affordances.github.io/resources/vrb_paper.pdf	Bahl, Mendonca et al., CVPR 2023	lesson	
+9		Week 9					subheading	
+9	2027-03-01	Applications: image generation		Latent Diffusion: High-Resolution Image Synthesis with Latent Diffusion Models	https://arxiv.org/pdf/2112.10752.pdf	Rombach, Blattmann et al., CVPR 2022		Introduction to how diffusion works, in place of the lesson
+9	2027-03-03	Progress session	Elevator pitches and posters				project	
+10		Week 10					subheading	
+10	2027-03-08	Project work week					cancelled	
+10	2027-03-10	Project work week					cancelled	
+11		Finals week					subheading	
+11	2027-03-19	Lightning talks, then a poster and demo session, closing with a look back at the course					final	1:30–3:30pm

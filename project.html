@@ -1,0 +1,260 @@
+---
+layout: default
+title: "Project"
+description: "The CS 216 project: tracks, stages, baselines, choosing a starting repository, and the final project page."
+---
+<nav class="card toc" aria-label="On this page">
+  <p><strong>On this page:</strong> <a href="#project-overview">Overview</a> · <a href="#question">Your question</a> · <a href="#tracks">Tracks</a> · <a href="#stages">Stages</a> · <a href="#baseline">Baselines</a> · <a href="#types">Types of project</a> · <a href="#ideas">Idea bank</a> · <a href="#repos">Starting repositories</a> · <a href="#final-session">Final session</a> · <a href="#final-page">Final project page</a></p>
+</nav>
+
+<section class="card" aria-labelledby="project-overview">
+  <h2 id="project-overview">Overview</h2>
+  <p>You will work in a pair or trio to answer one question with an experiment, building on an existing code repository. Start by getting a repository's demo to run.</p>
+  <p>You need the instructor's permission to work alone. A project tied to your own research is one reason to ask.</p>
+  <p>The project is 50% of your course grade, split across the stages below. The final session and your project page are the course's final-week activity, and there is no exam. Due dates for every stage are on the <a href="{{ '/schedule/' | relative_url }}">Schedule</a>, and templates and rubrics are on <a href="{{ site.canvas }}">Canvas</a>.</p>
+</section>
+
+<section class="card" aria-labelledby="question">
+    <h2 id="question">Pick a measurable question</h2>
+  <p>Your project needs a question you can answer with a measurement. If your idea is an application, turn it into a question first:</p>
+  <div class="table-scroll" role="region" aria-label="Turning ideas into questions table" tabindex="0">
+    <table class="data-table stack text-rows" role="table">
+      <caption class="visually-hidden">Application ideas and the measurable questions to ask instead</caption>
+      <thead role="rowgroup">
+        <tr role="row"><th role="columnheader" scope="col">Instead of</th><th role="columnheader" scope="col">Ask</th></tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row"><th role="rowheader" scope="row">Build a self-driving car</th><td role="cell" data-label="Ask">How much more often does a detector miss pedestrians at night than in daylight? How does accuracy change with pedestrian size or distance, and which part of the model causes the drop?</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Make a wildlife app</th><td role="cell" data-label="Ask">How much accuracy does a detector lose at camera locations it wasn't trained on? Are all animals detected equally often? Can we predict the situations under which an animal may be missed?</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Improve SAM 2</th><td role="cell" data-label="Ask">How many clicks does SAM 2 need to outline cells as well as it outlines everyday objects? How much does accuracy drop with fewer clicks, and on which object types is it least precise?</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>If your proposal doesn't have a measurable question, you will be asked to revise it. Once you have clear answers to types of formal questions as above you have an understanding of system limitations and can start to design modifications. This is where a "build" starts to take form.</p>
+</section>
+
+<section class="card" aria-labelledby="tracks">
+    <h2 id="tracks">Two tracks</h2>
+  <p><strong>Guided track.</strong> Adapt a pretrained detection, pose, or segmentation model to a new domain and analyze where it fails. You choose the domain and follow four steps: measure the pretrained model, adapt it, measure again, and categorize the remaining errors.</p>
+  <p><strong>Open track.</strong> Do a research project on any course topic. We will agree on the scope at the proposal.</p>
+  <p>You may build on your own research. The project must ask a separate question, the work must be done this quarter, and you must disclose the overlap.</p>
+</section>
+
+<section class="card" aria-labelledby="stages">
+  <h2 id="stages">Stages</h2>
+  <p>Percentages are shares of your course grade.</p>
+
+  <h3 id="groups">Groups</h3>
+  <p>Form a pair or trio on Canvas. For ideas, see the <a href="#ideas">idea bank</a> and the <a href="#repos">starting repositories</a>.</p>
+
+  <h3 id="proposal">Proposal (5%)</h3>
+  <p>Submit a seven-slide deck the day before the proposal session. The slides are:</p>
+  <ol>
+    <li>Your measurable question</li>
+    <li>A sketch of your main result</li>
+    <li>Your starting repository</li>
+    <li>The output of your <a href="#demo-check">repository demo check</a></li>
+    <li>Your data plan, with the two closest papers</li>
+    <li>Your baseline plan</li>
+    <li>Your plan and a fallback</li>
+  </ol>
+  <p>In class, each project gets about 9 minutes for a pitch and discussion. The proposal is graded live, and the outcome is approved, approved with changes, or needs reframing.</p>
+
+  <h3 id="peer-review">Proposal peer review (5%, individual)</h3>
+  <p>Review two other projects' proposals on four questions:</p>
+  <ul>
+    <li>Does it ask a measurable question?</li>
+    <li>Did the repository run?</li>
+    <li>Is the baseline the simplest one that answers the question?</li>
+    <li>Could the group finish the fallback?</li>
+  </ul>
+  <p>You are graded on completion and on how helpful the authors find your review. This 5% is counted separately from the 50% project grade.</p>
+
+  <h3 id="progress">Baseline milestone and progress session (10%)</h3>
+  <p>For the milestone, push a measured <a href="#baseline">baseline</a> to your repository, with the command that produced it and its saved output.</p>
+  <p>At the progress session, each project gets about 9 minutes, including feedback from the class. Show your baseline, your first results, and what is blocking you. Also hand in a short statement of who did what, and your AI-use disclosure. The baseline and the session are graded together, live, with a checkbox rubric.</p>
+
+  <h3 id="final-stage">Final session (15%) and final project page + code (20%)</h3>
+  <p>You present your project at a <a href="#final-session">poster and demo session</a>, then submit a <a href="#final-page">project page and your code</a>.</p>
+</section>
+
+<section class="card" aria-labelledby="baseline">
+    <h2 id="baseline">Baselines</h2>
+  <p>A baseline is a simple method with a measured result: random guessing, nearest neighbor, zero-shot CLIP, or your repository's off-the-shelf output. Pick the simplest one that answers your question. You have to run it yourself: an estimate or a number from a paper doesn't count.</p>
+  <p>Measure the baseline first, so you have a result to report if the rest doesn't work. You also need it to interpret later results. For example, 87% accuracy is less impressive if guessing gets 70%.</p>
+</section>
+
+<section class="card" aria-labelledby="types">
+  <h2 id="types">Five types of project</h2>
+  <p>If you have a topic but no question yet, start from one of these. Most only need you to run existing models, so they work with limited compute. Types 3 and 5 fit the guided track.</p>
+  <div class="table-scroll" role="region" aria-label="Types of project table" tabindex="0">
+    <table class="data-table stack text-rows" role="table">
+      <caption class="visually-hidden">Types of project and what each produces</caption>
+      <thead role="rowgroup">
+        <tr role="row">
+          <th role="columnheader" scope="col">Type</th>
+          <th role="columnheader" scope="col">What you do</th>
+          <th role="columnheader" scope="col">What you produce</th>
+        </tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row"><th role="rowheader" scope="row">1. Reproduce and stress-test</th><td role="cell" data-label="What you do">Reproduce one reported number from an open-source model, then test it on out-of-distribution data (this can be another public dataset or data you collected for your research).</td><td role="cell" data-label="What you produce">The reproduction and a robustness curve</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">2. Compare under a fixed budget</th><td role="cell" data-label="What you do">Compare 2 to 3 open-source models on the same task, data, and compute.</td><td role="cell" data-label="What you produce">A comparison table and a recommendation</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">3. Adapt to a new domain</th><td role="cell" data-label="What you do">Pick a domain where a model does poorly and improve it there, for example by fine-tuning. Measure how much labeled data it takes.</td><td role="cell" data-label="What you produce">Accuracy against amount of training data, and an analysis of the errors that remain</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">4. Ablate a model</th><td role="cell" data-label="What you do">Remove or change parts of one model to find out what matters.</td><td role="cell" data-label="What you produce">An ablation table and an explanation</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">5. Analyze failures</th><td role="cell" data-label="What you do">Collect inputs where a model fails, sort them into categories, and test hypotheses about the causes.</td><td role="cell" data-label="What you produce">Failure categories, with evidence for each</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card" aria-labelledby="ideas">
+  <h2 id="ideas">Idea bank</h2>
+  <p>Pick one of these and change the domain, model, or comparison. Check the dataset's license and download size before you choose it. "Type" refers to the five <a href="#types">types of project</a>.</p>
+
+  <h3>Guided track</h3>
+  <div class="table-scroll" role="region" aria-label="Guided track ideas table" tabindex="0">
+    <table class="data-table stack text-rows" role="table">
+      <caption class="visually-hidden">Guided track ideas</caption>
+      <thead role="rowgroup">
+        <tr role="row"><th role="columnheader" scope="col">Question</th><th role="columnheader" scope="col">Start from</th><th role="columnheader" scope="col">What you measure</th><th role="columnheader" scope="col">Type</th></tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row"><th role="rowheader" scope="row">How much accuracy does a COCO-trained detector lose in low light, and how many labeled night images does it take to recover it?</th><td role="cell" data-label="Start from">torchvision or Ultralytics; <a href="https://github.com/cs-chan/Exclusively-Dark-Image-Dataset">ExDark</a>, low-light images with boxes for 12 object classes</td><td role="cell" data-label="What you measure">AP (average precision) before and after fine-tuning, against number of training images</td><td role="cell" data-label="Type">3</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Does a wildlife detector still work at camera locations it never saw in training, and how many labeled images from a new location does it take to recover the lost accuracy?</th><td role="cell" data-label="Start from">Any detector in <a href="#repos">Starting repositories</a>; <a href="https://beerys.github.io/CaltechCameraTraps">Caltech Camera Traps</a>, which has a 20-location subset with boxes</td><td role="cell" data-label="What you measure">AP at seen and unseen locations, before and after fine-tuning, against number of training images</td><td role="cell" data-label="Type">3</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">How many labeled animal images does a human pose model need before it works on animals?</th><td role="cell" data-label="Start from">Ultralytics pose; <a href="https://github.com/AlexTheBad/AP-10K">AP-10K</a>, animal pose across many species</td><td role="cell" data-label="What you measure">Pose AP against number of labeled images, by species</td><td role="cell" data-label="Type">3</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">How many clicks does SAM 2 need in your domain (cells, satellite images, X-rays) compared with everyday photos, and does fine-tuning on a small labeled set reduce that number?</th><td role="cell" data-label="Start from">SAM 2, and a small labeled set you choose</td><td role="cell" data-label="What you measure">Mean IoU (intersection over union) against number of clicks, before and after fine-tuning</td><td role="cell" data-label="Type">3</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">When a detector misses an object, is the miss caused by size, occlusion, or crowding?</th><td role="cell" data-label="Start from">Any detector in <a href="#repos">Starting repositories</a>, on COCO val2017</td><td role="cell" data-label="What you measure">Share of misses in each category, with a test of one cause</td><td role="cell" data-label="Type">5</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Open track</h3>
+  <div class="table-scroll" role="region" aria-label="Open track ideas table" tabindex="0">
+    <table class="data-table stack text-rows" role="table">
+      <caption class="visually-hidden">Open track ideas</caption>
+      <thead role="rowgroup">
+        <tr role="row"><th role="columnheader" scope="col">Question</th><th role="columnheader" scope="col">Start from</th><th role="columnheader" scope="col">What you measure</th><th role="columnheader" scope="col">Type</th></tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row"><th role="rowheader" scope="row">Which kind of image shift hurts a detector most, and is it the same for Faster R-CNN and DETR?</th><td role="cell" data-label="Start from">torchvision and DETR; <a href="https://arxiv.org/abs/2307.12730">COCO-O</a>, six domains such as sketch, weather, and cartoon</td><td role="cell" data-label="What you measure">Drop in AP for each domain and model</td><td role="cell" data-label="Type">2</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Does CLIP hold up on drawings and sculptures better than a supervised classifier with the same accuracy on photos?</th><td role="cell" data-label="Start from">OpenCLIP and timm; <a href="https://github.com/hendrycks/imagenet-r">ImageNet-R</a>, 30,000 renditions of 200 ImageNet classes</td><td role="cell" data-label="What you measure">Top-1 accuracy gap between photos and renditions</td><td role="cell" data-label="Type">1</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">How much does CLIP's zero-shot accuracy depend on how the prompt is worded?</th><td role="cell" data-label="Start from">OpenCLIP, on a small dataset you know well</td><td role="cell" data-label="What you measure">Range of accuracy over 20 or more prompts, against a linear probe on a few labels</td><td role="cell" data-label="Type">1</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">With only a few labels per class, which frozen features work best: supervised, DINO, or CLIP?</th><td role="cell" data-label="Start from">timm, DINO, and OpenCLIP</td><td role="cell" data-label="What you measure">k-NN (k-nearest neighbors) or linear-probe accuracy against labels per class</td><td role="cell" data-label="Type">2</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Do DINO's attention maps outline objects better than a supervised ViT's?</th><td role="cell" data-label="Start from">DINO and timm; Pascal VOC, available through torchvision</td><td role="cell" data-label="What you measure">IoU between thresholded attention and object masks</td><td role="cell" data-label="Type">1</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">How many of a ViT's patches can you drop at test time before accuracy falls?</th><td role="cell" data-label="Start from">timm</td><td role="cell" data-label="What you measure">Accuracy and speed against fraction of patches kept, for two ways of choosing them</td><td role="cell" data-label="Type">4</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">What makes SAM 2 lose an object in video: occlusion, look-alikes, or time?</th><td role="cell" data-label="Start from">SAM 2; <a href="https://arxiv.org/abs/2302.01872">MOSE</a>, videos with crowding and occlusion</td><td role="cell" data-label="What you measure">J&amp;F (region and boundary score) by cause and by clip length</td><td role="cell" data-label="Type">5</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Does a vision-language model more often claim an absent object is present when it usually appears alongside an object that is there?</th><td role="cell" data-label="Start from">LLaVA through transformers; <a href="https://github.com/RUCAIBox/POPE">POPE</a>, which has random, popular, and adversarial questions</td><td role="cell" data-label="What you measure">F1 and yes-rate for each question type</td><td role="cell" data-label="Type">1</td></tr>
+        <tr role="row"><th role="rowheader" scope="row">Do generated training images help a classifier that has few real ones?</th><td role="cell" data-label="Start from">Latent Diffusion through diffusers, and timm</td><td role="cell" data-label="What you measure">Test accuracy against number of generated images added</td><td role="cell" data-label="Type">2</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card" aria-labelledby="repos">
+  <h2 id="repos">Starting repositories</h2>
+  <p>These repositories cover the seminar papers. We checked them in December 2026, in most cases by installing the current code and running a model on a CPU.</p>
+  <p>Most failures came from the newest PyTorch. Version 2.16 no longer has <code>torch.jit.script</code> and <code>torch.jit.load</code>, and several research repositories still call them. If you see <code>module 'torch.jit' has no attribute ...</code>, install an older version. PyTorch 2.8.0 with torchvision 0.23.0 worked for every entry marked "2.8".</p>
+
+  <h3>Recommended</h3>
+  <p>These are maintained libraries, and they ran on the newest PyTorch.</p>
+  <div class="table-scroll" role="region" aria-label="Recommended repositories table" tabindex="0">
+    <table class="data-table stack text-rows" role="table">
+      <caption class="visually-hidden">Recommended repositories</caption>
+      <thead role="rowgroup">
+        <tr role="row"><th role="columnheader" scope="col">Repository</th><th role="columnheader" scope="col">Use it for</th><th role="columnheader" scope="col">What was checked</th><th role="columnheader" scope="col">Notes</th></tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row"><th role="rowheader" scope="row"><a href="https://github.com/pytorch/vision">torchvision</a></th><td role="cell" data-label="Use it for">Faster R-CNN, Mask R-CNN, ResNet, standard datasets</td><td role="cell" data-label="What was checked">Faster and Mask R-CNN ran</td><td role="cell" data-label="Notes">The easiest way to run the R-CNN papers</td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><a href="https://github.com/huggingface/pytorch-image-models">timm</a></th><td role="cell" data-label="Use it for">ViT, Swin, ResNet, DINOv2</td><td role="cell" data-label="What was checked">ResNet-50, ViT-S, Swin-T, and DINOv2 ViT-S ran</td><td role="cell" data-label="Notes">Weights download from Hugging Face</td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><a href="https://github.com/ultralytics/ultralytics">Ultralytics</a></th><td role="cell" data-label="Use it for">Current YOLO models: detection, segmentation, pose</td><td role="cell" data-label="What was checked">Ran with released weights on a sample image for all three tasks. One epoch of fine-tuning on an 8-image sample also ran</td><td role="cell" data-label="Notes">Not the original YOLO code. The license is AGPL-3.0, which matters if you plan to release your work</td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><a href="https://github.com/huggingface/transformers">transformers</a></th><td role="cell" data-label="Use it for">SAM 2, DETR, CLIP, LLaVA</td><td role="cell" data-label="What was checked">SAM 2 ran. The DETR, CLIP, and LLaVA classes import</td><td role="cell" data-label="Notes">Use this for LLaVA. Pick a model that fits your GPU's memory</td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><a href="https://github.com/mlfoundations/open_clip">OpenCLIP</a></th><td role="cell" data-label="Use it for">CLIP models</td><td role="cell" data-label="What was checked">Model builds</td><td role="cell" data-label="Notes">A maintained alternative to OpenAI's CLIP repository</td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><a href="https://github.com/huggingface/diffusers">diffusers</a></th><td role="cell" data-label="Use it for">Latent diffusion</td><td role="cell" data-label="What was checked">A small latent diffusion network ran</td><td role="cell" data-label="Notes">Use this in place of the original Latent Diffusion code</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Original paper code</h3>
+  <div class="table-scroll" role="region" aria-label="Original paper code table" tabindex="0">
+    <table class="data-table stack text-rows" role="table">
+      <caption class="visually-hidden">Original paper code</caption>
+      <thead role="rowgroup">
+        <tr role="row"><th role="columnheader" scope="col">Repository</th><th role="columnheader" scope="col">Last commit</th><th role="columnheader" scope="col">What was checked</th><th role="columnheader" scope="col">Notes</th></tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row"><th role="rowheader" scope="row"><a href="https://github.com/facebookresearch/detr">DETR</a></th><td role="cell" data-label="Last commit">Mar 2024</td><td role="cell" data-label="What was checked">Ran on the newest PyTorch and on 2.8</td><td role="cell" data-label="Notes">Has Colab notebooks. Evaluation needs the COCO images</td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><a href="https://github.com/facebookresearch/dino">DINO</a></th><td role="cell" data-label="Last commit">Apr 2023</td><td role="cell" data-label="What was checked">Ran on the newest PyTorch and on 2.8, attention maps included</td><td role="cell" data-label="Notes">Fine for features and attention maps. Training needs many GPUs</td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><a href="https://github.com/facebookresearch/detectron2">Detectron2</a></th><td role="cell" data-label="Last commit">Dec 2026</td><td role="cell" data-label="What was checked">Failed on the newest PyTorch. Faster and Mask R-CNN ran on 2.8</td><td role="cell" data-label="Notes">Builds from source, which takes several minutes. Also needs <code>setuptools&lt;81</code></td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><a href="https://github.com/openai/CLIP">CLIP</a></th><td role="cell" data-label="Last commit">Mar 2026</td><td role="cell" data-label="What was checked">Loading weights fails on the newest PyTorch. The model ran on 2.8</td><td role="cell" data-label="Notes">OpenCLIP avoids this problem</td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><a href="https://github.com/facebookresearch/sam2">SAM 2</a></th><td role="cell" data-label="Last commit">Dec 2024</td><td role="cell" data-label="What was checked">Failed on the newest PyTorch. Ran on 2.8 with a click prompt</td><td role="cell" data-label="Notes">Has Colab notebooks. The transformers version ran on the newest PyTorch</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Not recommended</h3>
+  <p>We didn't run these. Their setup is too old or too complicated for a quarter project.</p>
+  <div class="table-scroll" role="region" aria-label="Repositories we do not recommend table" tabindex="0">
+    <table class="data-table stack text-rows" role="table">
+      <caption class="visually-hidden">Repositories we do not recommend</caption>
+      <thead role="rowgroup">
+        <tr role="row"><th role="columnheader" scope="col">Repository</th><th role="columnheader" scope="col">Last commit</th><th role="columnheader" scope="col">Why</th></tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row"><th role="rowheader" scope="row"><a href="https://github.com/haotian-liu/LLaVA">LLaVA</a></th><td role="cell" data-label="Last commit">May 2024</td><td role="cell" data-label="Why">Pinned to PyTorch 2.1.2 and an old transformers. Use transformers</td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><a href="https://github.com/CompVis/latent-diffusion">Latent Diffusion</a></th><td role="cell" data-label="Last commit">Jul 2022</td><td role="cell" data-label="Why">Pinned to Python 3.8 and PyTorch 1.7. Use diffusers</td></tr>
+        <tr role="row"><th role="rowheader" scope="row"><a href="https://github.com/shikharbahl/vrb">VRB</a></th><td role="cell" data-label="Last commit">Apr 2023</td><td role="cell" data-label="Why">Has a demo script, but weights are on a personal Google Drive link and it depends on a separate segmentation project</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 id="own-repo">Choosing your own repository</h3>
+  <p>Before you choose a repository, check that:</p>
+  <ul>
+    <li>The README has a working install and a runnable demo or evaluation command.</li>
+    <li>It had a commit in the last 2 years or so, or it's a maintained library such as <code>torchvision</code>, <code>timm</code>, or Hugging Face.</li>
+    <li>It's an official implementation, or it has a few hundred or more stars.</li>
+    <li>Pretrained weights are downloadable. Avoid anything that says "train for 8 GPU-days".</li>
+    <li>It runs on a single GPU, such as the one in free Colab.</li>
+  </ul>
+  <h3 id="demo-check">Repository demo check</h3>
+  <p>Do this before you write any other code. You need the output for your proposal:</p>
+  <ol>
+    <li>Install the repository in a new environment.</li>
+    <li>Run its own demo or evaluation command, with its released weights.</li>
+    <li>Run the same command on one image of yours.</li>
+    <li>Save the command, the output, and the versions of Python and PyTorch. These go on your proposal deck.</li>
+  </ol>
+
+  <h3 id="compute">Compute</h3>
+  <p>Plan for one GPU. The free tier of Google Colab gives access to one, but <a href="https://research.google.com/colaboratory/faq.html">Google doesn't guarantee availability</a>, and a free notebook runs for at most 12 hours. Save your results as you go. If your project needs more, list what you need in your proposal and where you plan to get it, so the instructor can verify the plan.</p>
+</section>
+
+<section class="card" aria-labelledby="final-session">
+  <h2 id="final-session">Final session</h2>
+  <p>The final session is a poster and demo session in the final exam slot. It starts with a 2-minute lightning talk from each project, followed by two poster and demo halves of about 40 minutes each (in one half you present a poster or laptop demo, and in the other you visit other projects), and closes with a brief look back at the course.</p>
+  <p>You are graded live on your lightning talk and on the instructor's conversation with you at your poster. Be ready to explain your result and to compare it with the closest prior work. Materials are due the day before, and attendance is required.</p>
+</section>
+
+<section class="card" aria-labelledby="final-page">
+    <h2 id="final-page">Final project page and code</h2>
+  <p>Your group submits a project page and a link to your code repository. The page is graded with this checklist:</p>
+  <ul>
+    <li>The question is specific enough to answer.</li>
+    <li>The baseline fits the question and has a measured result.</li>
+    <li>The results include a comparison or a curve.</li>
+    <li>The evaluation uses held-out data, nothing was tuned on test data, and the limitations are stated.</li>
+    <li>The evidence shown supports the conclusion.</li>
+    <li>The result is compared with the closest prior work.</li>
+    <li>The page says what you added to the original repository.</li>
+    <li>AI use is <a href="{{ '/syllabus/' | relative_url }}#ai-tools">disclosed</a>.</li>
+  </ul>
+  <p>These research project pages are good examples:</p>
+  <ul>
+    <li><a href="https://vlmsareblind.github.io">Vision language models are blind</a> asks one question through seven simple tasks. Its results table includes random guessing as a baseline.</li>
+    <li><a href="https://tsb0601.github.io/mmvp_blog">Eyes Wide Shut?</a> starts from failures, looks for their cause, and then tests a fix.</li>
+    <li><a href="https://peterwang512.github.io/CNNDetection/">CNN-generated images are surprisingly easy to spot... for now</a> trains on images from one generator and tests on 11. Its discussion states the limitations clearly, though note that this page doesn't contain results the way your final project should.</li>
+    <li><a href="https://sd-complements-dino.github.io">A Tale of Two Features</a> compares Stable Diffusion and DINOv2 features, mostly through figures.</li>
+  </ul>
+  <p>Your repository needs a README with a code map, a <code>CONTRIBUTIONS.md</code> listing every file your group wrote or changed, and a <code>results/</code> folder with the saved outputs behind the numbers you report. We will spot-check the code.</p>
+</section>
