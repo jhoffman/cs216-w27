@@ -144,11 +144,12 @@ There are 12 paper reviews, one for each paper session from ViT on. You are excu
 | **1** | Submitted, but incomplete, too generic to be about this paper, or mostly copied from an AI tool. |
 | **0** | Not submitted by the deadline. |
 
-Three of the reviews have special instructions; the rest use the standard template:
+Four of the reviews have special instructions; the rest use the standard template:
 
 | Review | What you do |
 |---|---|
-| **ViT:** first attempt | Write a full review on your own, then add a short note comparing it with the paper's [public ICLR reviews on OpenReview](https://openreview.net/forum?id=YicbFdNTTy). In the next session, you and a partner check each other's reviews against the checklist below. |
+| **ViT:** first attempt | Write a full review on your own, then add a short note comparing it with the paper's [public ICLR reviews on OpenReview](https://openreview.net/forum?id=YicbFdNTTy). |
+| **Swin:** checking weaknesses | Write a standard review. In class, you and a partner trade reviews and check each other's weaknesses against the checklist below. |
 | **CLIP:** critique an AI review | Instead of a standard review, generate a review with an AI tool, then annotate what is generic, wrong, or missing. Discussion opens with what the AI reviews got wrong. |
 | **YOLO:** strengths and weaknesses | Write a standard review. In class, you and a partner trade reviews and critique the strengths and weaknesses each of you wrote. |
 | **All other papers** | Write a standard review on the template. |
