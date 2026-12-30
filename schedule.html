@@ -61,7 +61,7 @@ title: "Schedule"
               {% if row.lesson %}<span class="lesson-line"><strong>Lesson:</strong> {{ row.lesson }}</span>{% endif %}
               {% if row.notes %}<span class="lesson-line muted">{{ row.notes }}</span>{% endif %}
             </td>
-            <td role="cell">{%- if row.link %}<a href="{{ row.link }}">{{ row.paper }}{% if row.link contains ".pdf" %} (PDF){% endif %}</a>{% else %}{{ row.paper }}{% endif -%}
+            <td role="cell">{%- if row.link %}<a href="{{ row.link }}">{{ row.paper }}{% if row.link contains ".pdf" %}<span class="visually-hidden"> (PDF)</span>{% endif %}</a>{% else %}{{ row.paper }}{% endif -%}
               {%- if row.citation %}<span class="lesson-line muted">{{ row.citation }}</span>{% endif -%}</td>
             <td role="cell">{%- capture items %}
                 {% for a in site.data.assignments %}

@@ -29,6 +29,6 @@ You will use these in the project.
 * [Python](https://www.python.org/) and [Matplotlib](https://matplotlib.org/)
 * [PyTorch](https://pytorch.org/)
 * [Google Colab](https://colab.research.google.com/) (the free tier is enough for a properly scoped project)
-* [Linear algebra review (PDF)](http://www.cs.cmu.edu/~zkolter/course/15-884/linalg-review.pdf), by Zico Kolter and Chuong Do
-* [The Matrix Cookbook (PDF)](https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf), a reference for matrix identities
+* [Linear algebra review<span class="visually-hidden"> (PDF)</span>](http://www.cs.cmu.edu/~zkolter/course/15-884/linalg-review.pdf), by Zico Kolter and Chuong Do
+* [The Matrix Cookbook<span class="visually-hidden"> (PDF)</span>](https://www.math.uwaterloo.ca/~hwolkowi/matrixcookbook.pdf), a reference for matrix identities
 </section>

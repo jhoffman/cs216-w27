@@ -33,7 +33,7 @@ Add a tab-separated row to `_data/schedule.tsv`, in date order. It is safe to ed
 | `topic` | Topic, starting with the section name. On a `subheading` row, the week title |
 | `lesson` | Skill lesson, shown as a second line under the topic |
 | `paper` | Paper title, or a textbook reading such as `FCV 1–3` |
-| `link` | Paper URL. The title becomes a link, and "(PDF)" is added when the URL contains `.pdf` |
+| `link` | Paper URL. The title becomes a link, and screen readers also hear "(PDF)" when the URL contains `.pdf` |
 | `citation` | Authors, venue, and year |
 | `type` | The row's tag: `opener`, `lesson` (lesson + paper), `project`, `cancelled` (no class), or `final`. `subheading` starts a new week. Leave empty for no tag |
 | `notes` | One-off note, shown in gray |
@@ -75,7 +75,7 @@ The layout, colors, and tables are built to meet AA. When editing:
 
 - **Headings:** each page's `<h1>` comes from `title:` in the front matter. Start page content at `##` and don't skip levels.
 - **Colors:** use `--color-link` for text links, not `--color-accent`. The accent blue is only 3.3:1 on white, so keep it for borders and fills.
-- **Link text:** make it descriptive ("ViT reviews", not "here"), and add "(PDF)" to links that point to PDFs.
+- **Link text:** make it descriptive ("ViT reviews", not "here"), and add `<span class="visually-hidden"> (PDF)</span>` to links that point to PDFs. It is read aloud but not shown.
 - **Status:** never show status with color alone. Use the `.tag` labels.
 - **Photos:** the staff photo uses `alt=""` because the name sits right next to it. Any other image needs real alt text.
 - **Linked files:** slides, handouts, and PDFs must be accessible too. Export tagged PDFs, and caption any videos.
