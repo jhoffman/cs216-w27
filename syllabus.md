@@ -126,7 +126,7 @@ If you used no tools, say so. You are responsible for everything you submit, inc
 
 Using AI tools without disclosing them is academic dishonesty.
 
-The same goes for me. I used Claude to help make the website, handouts, and slides, and to run the model demos. I checked and edited the materials, and any mistakes are mine.
+The same goes for me. I used Claude and Cursor to help make the website, handouts, and slides, and to run the model demos. I checked and edited the materials, and any mistakes are mine.
 </section>
 
 <section class="card" markdown="1">
