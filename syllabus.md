@@ -197,7 +197,7 @@ Students who need accommodations should register with the [UCI Disability Servic
 
 **Basic needs**
 
-If you have trouble securing enough food or housing, and you believe this may affect your performance in the course, please contact the [Dean of Students](https://www.dos.uci.edu/) (949-824-5590) or the [UCI Basic Needs Center](https://basicneeds.uci.edu/) for support.
+If you have trouble securing enough food or housing, and you believe this may affect your performance in the course, please contact the [Dean of Students](https://www.dos.uci.edu/) (949-824-5181) or the [UCI Basic Needs Center](https://basicneeds.uci.edu/) for support.
 
 **Sexual violence and sexual harassment**
 

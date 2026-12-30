@@ -46,7 +46,7 @@ You present one paper during the quarter, and it is graded live. Each paper has 
 
 [Preparing your session](#prepare) explains each one. The rubric is in the [Canvas]({{ site.canvas }}) assignment.
 
-**Sign-up.** Sign up in the first week; the deadline is on the [Schedule]({{ '/schedule/' | relative_url }}). Every paper needs one presenter before any paper gets a second. If you add the course after the deadline, contact the instructor for a slot.
+**Sign-up.** Sign up on Canvas in the first week; the deadline is on the [Schedule]({{ '/schedule/' | relative_url }}). Every paper needs one presenter before any paper gets a second. If you add the course after the deadline, contact the instructor for a slot.
 
 **Slides.** Submit your slides on [Canvas]({{ site.canvas }}) by **5pm the day before your session**.
 
