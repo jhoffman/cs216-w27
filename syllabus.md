@@ -60,7 +60,7 @@ Outcome 1 is assessed mainly through reviews, the seminar role, and discussion. 
 
 **Seminar role.** Once in the quarter, you present a paper and run its discussion, alone or with a partner, depending on enrollment. See [Seminar roles]({{ '/seminars/' | relative_url }}#roles).
 
-**Participation.** Every session includes discussion, in pairs and as a class, and you'll be asked once or twice to defend a point from one of your reviews. See [Discussion]({{ '/seminars/' | relative_url }}#discussion).
+**Participation.** Every session includes discussion, in pairs and as a class, and you'll be asked once or twice to defend a point from one of your reviews. Signing up for a seminar role and joining a project group by their deadlines on the [Schedule]({{ '/schedule/' | relative_url }}) each earn 2 of the 15 participation points. See [Discussion]({{ '/seminars/' | relative_url }}#discussion).
 
 **Project.** In a pair or trio, you answer one measurable question using open-source vision models. The final project page and code are the course's final-week activity under UCI Senate Regulation A465. See the [project instructions]({{ '/project/' | relative_url }}).
 
