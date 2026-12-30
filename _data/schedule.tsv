@@ -22,12 +22,12 @@ week	date	topic	lesson	paper	link	citation	type	notes
 7	2027-02-17	Segmentation: promptable, in images and video	Designing experiments	SAM 3: Segment Anything with Concepts	https://arxiv.org/abs/2511.16719	Carion et al., ICLR 2026	lesson	
 8		Week 8					subheading	
 8	2027-02-22	Applications: from features to systems, and vision-language models		LLaVA: Visual Instruction Tuning	https://arxiv.org/abs/2304.08485	Liu et al., NeurIPS 2023	opener	
-8	2027-02-24	Applications: robot learning	Making figures	π0.5: a Vision-Language-Action Model with Open-World Generalization	https://arxiv.org/abs/2504.16054	Black et al., CoRL 2025	lesson	
+8	2027-02-24	Progress session	Elevator pitches and posters				project	
 9		Week 9					subheading	
 9	2027-03-01	Applications: image generation		Latent Diffusion: High-Resolution Image Synthesis with Latent Diffusion Models	https://arxiv.org/pdf/2112.10752.pdf	Rombach, Blattmann et al., CVPR 2022		Introduction to how diffusion works, in place of the lesson
-9	2027-03-03	Progress session	Elevator pitches and posters				project	
+9	2027-03-03	Applications: robot learning	Making figures	π0.5: a Vision-Language-Action Model with Open-World Generalization	https://arxiv.org/abs/2504.16054	Black et al., CoRL 2025	lesson	
 10		Week 10					subheading	
-10	2027-03-08	Project work week					cancelled	
-10	2027-03-10	Project work week					cancelled	
+10	2027-03-08	Optional office hours during class time, to discuss your project with the instructor					office	
+10	2027-03-10	Lightning talks, then a poster and demo session, closing with a look back at the course					final	
 11		Finals week					subheading	
-11	2027-03-19	Lightning talks, then a poster and demo session, closing with a look back at the course					final	1:30–3:30pm
+11	2027-03-19	No exam. Only the project page and code are due					cancelled	

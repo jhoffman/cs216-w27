@@ -62,7 +62,7 @@ Outcome 1 is assessed mainly through reviews, the seminar role, and discussion. 
 
 **Participation.** Every session includes discussion, in pairs and as a class, and you'll be asked once or twice to defend a point from one of your reviews. See [Discussion]({{ '/seminars/' | relative_url }}#discussion).
 
-**Project.** In a pair or trio, you answer one measurable question using open-source vision models. The final session and the final project page are the course's final-week activity under UCI Senate Regulation A465. See the [project instructions]({{ '/project/' | relative_url }}).
+**Project.** In a pair or trio, you answer one measurable question using open-source vision models. The final project page and code are the course's final-week activity under UCI Senate Regulation A465. See the [project instructions]({{ '/project/' | relative_url }}).
 
 There are no programming assignments and no exam.
 </section>
@@ -100,7 +100,7 @@ There are no programming assignments and no exam.
 <section class="card" markdown="1">
 ## Attendance {#attendance}
 
-Attendance is recorded every session and counts toward your participation grade. You may miss up to 2 non-required sessions without penalty. Any absence beyond those needs the instructor's approval.
+Attendance is recorded every session, except the optional office hours on the Monday of week 10, and counts toward your participation grade. You may miss up to 2 non-required sessions without penalty. Any absence beyond those needs the instructor's approval.
 
 Four sessions are required and cannot use a free absence: your own seminar role, the proposal session, the progress session, and the final session. If you have a conflict with one of these, contact the instructor in advance.
 </section>

@@ -123,8 +123,8 @@ The lessons, in order:
 5. Making presentations, before the proposal decks are due
 6. Keeping up with arXiv
 7. Designing experiments, before the baseline is due
-8. Making figures
-9. Elevator pitches and posters, at the progress session
+8. Elevator pitches and posters, at the progress session
+9. Making figures
 
 The image generation session has an introduction to how diffusion works instead of a lesson.
 </section>

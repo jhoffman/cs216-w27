@@ -93,21 +93,21 @@
   time: "12pm"
   link: ""
 
-- title: "Review: π0.5"
-  type: review
-  due: 2027-02-24
-  time: "12pm"
-  link: ""
-
 - title: "Review: Latent Diffusion"
   type: review
   due: 2027-03-01
   time: "12pm"
   link: ""
 
+- title: "Review: π0.5"
+  type: review
+  due: 2027-03-03
+  time: "12pm"
+  link: ""
+
 - title: "Final session materials"
   type: project
-  due: 2027-03-18
+  due: 2027-03-09
   link: ""
 
 - title: "Final project page + code"

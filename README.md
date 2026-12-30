@@ -35,7 +35,7 @@ Add a tab-separated row to `_data/schedule.tsv`, in date order. It is safe to ed
 | `paper` | Paper title, or a textbook reading such as `FCV 1–3` |
 | `link` | Paper URL. The title becomes a link, and screen readers also hear "(PDF)" when the URL contains `.pdf` |
 | `citation` | Authors, venue, and year |
-| `type` | The row's tag: `opener`, `lesson` (lesson + paper), `project`, `cancelled` (no class), or `final`. `subheading` starts a new week. Leave empty for no tag |
+| `type` | The row's tag: `opener`, `lesson` (lesson + paper), `project`, `office` (optional office hours), `cancelled` (no class), or `final`. `subheading` starts a new week. Leave empty for no tag |
 | `notes` | One-off note, shown in gray |
 
 ### Add or change a deadline
