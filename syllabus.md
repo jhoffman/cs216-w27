@@ -54,7 +54,7 @@ Outcome 1 is assessed mainly through reviews, the seminar role, and discussion. 
 <section class="card" markdown="1">
 ## Course components {#components}
 
-**Class** meets in person, {{ site.lecture_days }} {{ site.lecture_time }} in {{ site.lecture_location }}. Slides and readings are posted on [Canvas]({{ site.canvas }}).
+**Class** meets in person, {{ site.lecture_days }} {{ site.lecture_time }} in {{ site.lecture_location }}. Slides and readings are linked from the [Schedule]({{ '/schedule/' | relative_url }}).
 
 **Reviews.** You review each paper from ViT on before its session (except the one you present). Each review is graded 0, 1, or 2, and your lowest two are dropped. See [Reviews]({{ '/seminars/' | relative_url }}#reviews).
 
