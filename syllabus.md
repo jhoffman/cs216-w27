@@ -125,6 +125,8 @@ Using AI tools (for example ChatGPT or Claude) is **permitted** for every part o
 If you used no tools, say so. You are responsible for everything you submit, including any error a tool introduced. Much of your grade comes from live work, where you explain and defend your own reviews, slides, and results.
 
 Using AI tools without disclosing them is academic dishonesty.
+
+I follow the same rule. I used Claude to draft and lay out the website, handouts, and slides, and to run the model demos in the slides. I reviewed and edited the materials, and I take responsibility for their content.
 </section>
 
 <section class="card" markdown="1">
