@@ -140,7 +140,7 @@ There are 12 paper reviews, one for each paper session from ViT on. You are excu
 
 | Grade | What it means |
 |---|---|
-| **2** | Your own reading of the paper. It completes all parts of the Canvas template and makes specific points about this paper. |
+| **2** | Your own reading of the paper. It completes all parts of the review template and makes specific points about this paper. |
 | **1** | Submitted, but incomplete, too generic to be about this paper, or mostly copied from an AI tool. |
 | **0** | Not submitted by the deadline. |
 
