@@ -158,9 +158,11 @@ Separate from paper reviews, you also peer-review two other groups' project prop
 
 ### Review checklist {#checklist}
 
-Check each weakness you list against three tests:
+Look beyond the experiments. Is the problem important? Is the idea sound and well motivated? Does the evidence support the claims?
 
-1. It points to a specific figure, table, or equation.
+Then check each weakness you list against three tests:
+
+1. It points to a specific part of the paper: a claim, a design choice, a figure, a table, or an equation.
 2. It proposes a concrete experiment or fix.
 3. The authors would learn something from it.
 </section>
